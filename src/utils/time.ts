@@ -24,3 +24,8 @@ export function formatDuration(ms: number): string {
   if (hours === 0) return `${minutes} min`;
   return `${hours} h ${String(minutes).padStart(2, '0')} min`;
 }
+
+/** Data i godzina po polsku, np. "8 gru 2026, 10:00". */
+export function formatDateTime(iso: string): string {
+  return new Intl.DateTimeFormat('pl-PL', { dateStyle: 'medium', timeStyle: 'short' }).format(new Date(iso));
+}
