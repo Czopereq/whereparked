@@ -35,3 +35,6 @@ android/capacitor-cordova-android-plugins/build/
 # Logi
 npm-debug.log*
 .eslintcache
+
+# Lokalne ustawienia Claude Code
+.claude/
