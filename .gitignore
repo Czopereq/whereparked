@@ -1,2 +1,37 @@
 # Lokalne dokumenty robocze (poza repozytorium)
 docs/plans/
+.godmode/
+
+# Zależności
+/node_modules
+
+# Testy i build
+/coverage
+/dist
+
+# Sekrety i konfiguracja lokalna
+.env
+.env.local
+.env.*.local
+
+# Android
+android/app/build/
+android/build/
+android/.gradle/
+android/.idea/
+android/local.properties
+android/capacitor-cordova-android-plugins/build/
+*.keystore
+*.jks
+*.apk
+*.aab
+
+# Edytory i system
+.DS_Store
+/.vscode/*
+!/.vscode/extensions.json
+.idea
+
+# Logi
+npm-debug.log*
+.eslintcache
